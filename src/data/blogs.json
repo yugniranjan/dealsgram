@@ -1,0 +1,97 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Top 10 Amazon Deals You Shouldn't Miss This January",
+      "slug": "top-amazon-deals-january-2025",
+      "excerpt": "Discover the best Amazon deals with exclusive cashback offers. From electronics to fashion, we've curated the top 10 deals for you.",
+      "content": "Amazon's January sale is here with incredible discounts across all categories. Here are the top 10 deals you absolutely cannot miss...",
+      "image": "https://asset22.ckassets.com/resources/image/blog_images/amazon-deals-blog.png",
+      "category": "Deals",
+      "author": "CashKaro Team",
+      "publishedAt": "2025-01-05",
+      "readTime": "5 min read",
+      "featured": true,
+      "tags": ["amazon", "deals", "shopping", "cashback"]
+    },
+    {
+      "id": 2,
+      "title": "How to Maximize Your Cashback on Myntra",
+      "slug": "maximize-cashback-myntra",
+      "excerpt": "Learn the best strategies to earn maximum cashback on your Myntra purchases. Tips and tricks from our shopping experts.",
+      "content": "Myntra is one of the best platforms for fashion shopping in India. Here's how you can maximize your savings...",
+      "image": "https://asset22.ckassets.com/resources/image/blog_images/myntra-cashback-blog.png",
+      "category": "Tips & Tricks",
+      "author": "Priya Sharma",
+      "publishedAt": "2025-01-03",
+      "readTime": "4 min read",
+      "featured": true,
+      "tags": ["myntra", "fashion", "cashback", "tips"]
+    },
+    {
+      "id": 3,
+      "title": "Best Credit Cards for Cashback in 2025",
+      "slug": "best-credit-cards-cashback-2025",
+      "excerpt": "Compare the top credit cards that offer the highest cashback rewards. Find the perfect card for your spending habits.",
+      "content": "Choosing the right credit card can significantly boost your savings. Here's our comprehensive guide...",
+      "image": "https://asset22.ckassets.com/resources/image/blog_images/credit-cards-blog.png",
+      "category": "Finance",
+      "author": "Rahul Verma",
+      "publishedAt": "2025-01-01",
+      "readTime": "8 min read",
+      "featured": false,
+      "tags": ["credit cards", "banking", "finance", "cashback"]
+    },
+    {
+      "id": 4,
+      "title": "Nykaa Sale: Best Beauty Products Under ₹500",
+      "slug": "nykaa-sale-beauty-products-under-500",
+      "excerpt": "Get the best beauty and skincare products at unbelievable prices. Our curated list of must-have products under ₹500.",
+      "content": "Nykaa's sale brings amazing discounts on premium beauty products. Here are our top picks under ₹500...",
+      "image": "https://asset22.ckassets.com/resources/image/blog_images/nykaa-sale-blog.png",
+      "category": "Beauty",
+      "author": "Anjali Gupta",
+      "publishedAt": "2024-12-28",
+      "readTime": "6 min read",
+      "featured": false,
+      "tags": ["nykaa", "beauty", "skincare", "sale"]
+    },
+    {
+      "id": 5,
+      "title": "Travel Cashback Guide: Save Big on Your Next Trip",
+      "slug": "travel-cashback-guide",
+      "excerpt": "Planning a vacation? Here's how to earn cashback on flights, hotels, and more. Your complete travel savings guide.",
+      "content": "Traveling doesn't have to be expensive. With the right strategies, you can save significantly on every trip...",
+      "image": "https://asset22.ckassets.com/resources/image/blog_images/travel-cashback-blog.png",
+      "category": "Travel",
+      "author": "Vikram Singh",
+      "publishedAt": "2024-12-25",
+      "readTime": "7 min read",
+      "featured": true,
+      "tags": ["travel", "flights", "hotels", "cashback"]
+    },
+    {
+      "id": 6,
+      "title": "Flipkart vs Amazon: Where to Get Better Deals?",
+      "slug": "flipkart-vs-amazon-deals-comparison",
+      "excerpt": "A detailed comparison of deals and cashback offers on India's two biggest e-commerce platforms.",
+      "content": "When it comes to online shopping in India, Flipkart and Amazon are the two giants. Let's compare their offerings...",
+      "image": "https://asset22.ckassets.com/resources/image/blog_images/flipkart-amazon-blog.png",
+      "category": "Comparison",
+      "author": "CashKaro Team",
+      "publishedAt": "2024-12-20",
+      "readTime": "10 min read",
+      "featured": false,
+      "tags": ["flipkart", "amazon", "comparison", "deals"]
+    }
+  ],
+  "blogCategories": [
+    { "id": "all", "name": "All Posts" },
+    { "id": "deals", "name": "Deals" },
+    { "id": "tips", "name": "Tips & Tricks" },
+    { "id": "finance", "name": "Finance" },
+    { "id": "beauty", "name": "Beauty" },
+    { "id": "travel", "name": "Travel" },
+    { "id": "comparison", "name": "Comparison" }
+  ]
+}

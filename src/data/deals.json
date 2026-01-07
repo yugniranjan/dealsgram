@@ -1,0 +1,141 @@
+{
+  "flashDeals": [
+    {
+      "id": 1,
+      "title": "TimesPrime All in One",
+      "store": "TimesPrime",
+      "image": "https://asset22.ckassets.com/resources/image/flashdeal_images/timesprime-flashdeal.png",
+      "originalPrice": 1499,
+      "discountedPrice": 999,
+      "cashback": "₹200 Cashback",
+      "expiresAt": "2025-01-08T23:59:59",
+      "category": "subscription"
+    },
+    {
+      "id": 2,
+      "title": "Clove Oral Care Complete Pack",
+      "store": "Clove",
+      "image": "https://asset22.ckassets.com/resources/image/flashdeal_images/clove-flashdeal.png",
+      "originalPrice": 899,
+      "discountedPrice": 449,
+      "cashback": "₹50 Cashback",
+      "expiresAt": "2025-01-08T23:59:59",
+      "category": "health"
+    },
+    {
+      "id": 3,
+      "title": "Axis Bank Flipkart Card",
+      "store": "Axis Bank",
+      "image": "https://asset22.ckassets.com/resources/image/flashdeal_images/axisbank-flashdeal.png",
+      "originalPrice": 0,
+      "discountedPrice": 0,
+      "cashback": "₹1500 Cashback",
+      "expiresAt": "2025-01-08T23:59:59",
+      "category": "banking"
+    },
+    {
+      "id": 4,
+      "title": "Koparo Home Cleaning Kit",
+      "store": "Koparo",
+      "image": "https://asset22.ckassets.com/resources/image/flashdeal_images/koparo-flashdeal.png",
+      "originalPrice": 1299,
+      "discountedPrice": 799,
+      "cashback": "20% Cashback",
+      "expiresAt": "2025-01-08T23:59:59",
+      "category": "home"
+    },
+    {
+      "id": 5,
+      "title": "boAt Airdopes 141",
+      "store": "boAt",
+      "image": "https://asset22.ckassets.com/resources/image/flashdeal_images/boat-flashdeal.png",
+      "originalPrice": 2990,
+      "discountedPrice": 1299,
+      "cashback": "10% Cashback",
+      "expiresAt": "2025-01-08T23:59:59",
+      "category": "electronics"
+    },
+    {
+      "id": 6,
+      "title": "Myntra Fashion Sale",
+      "store": "Myntra",
+      "image": "https://asset22.ckassets.com/resources/image/flashdeal_images/myntra-flashdeal.png",
+      "originalPrice": 0,
+      "discountedPrice": 0,
+      "cashback": "Up to 7.5% Cashback",
+      "expiresAt": "2025-01-08T23:59:59",
+      "category": "fashion"
+    }
+  ],
+  "topDeals": [
+    {
+      "id": 1,
+      "title": "Amazon Great Indian Festival",
+      "store": "Amazon",
+      "description": "Up to 80% off on Electronics, Fashion, Home & more",
+      "cashback": "Up to 8% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/deal_images/amazon-deal.png",
+      "validTill": "2025-01-31",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Flipkart Big Billion Days",
+      "store": "Flipkart",
+      "description": "Mega discounts across all categories",
+      "cashback": "Up to 6% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/deal_images/flipkart-deal.png",
+      "validTill": "2025-01-31",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "AJIO All Stars Sale",
+      "store": "AJIO",
+      "description": "50-90% off on fashion + Extra 10% AJIO Supercash",
+      "cashback": "Up to 8% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/deal_images/ajio-deal.png",
+      "validTill": "2025-01-15",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Nykaa Pink Friday Sale",
+      "store": "Nykaa",
+      "description": "Flat 50% off on beauty & skincare",
+      "cashback": "Up to 12% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/deal_images/nykaa-deal.png",
+      "validTill": "2025-01-20",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "MamaEarth BOGO Sale",
+      "store": "MamaEarth",
+      "description": "Buy 1 Get 1 Free on all products",
+      "cashback": "Up to 20% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/deal_images/mamaearth-deal.png",
+      "validTill": "2025-01-25",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "title": "Croma Electronics Fest",
+      "store": "Croma",
+      "description": "Up to 40% off + No Cost EMI",
+      "cashback": "Up to 5% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/deal_images/croma-deal.png",
+      "validTill": "2025-01-18",
+      "featured": false
+    }
+  ],
+  "dealCategories": [
+    { "id": "all", "name": "All Deals" },
+    { "id": "flash", "name": "Flash Deals" },
+    { "id": "fashion", "name": "Fashion" },
+    { "id": "electronics", "name": "Electronics" },
+    { "id": "beauty", "name": "Beauty" },
+    { "id": "travel", "name": "Travel" },
+    { "id": "banking", "name": "Banking" }
+  ]
+}

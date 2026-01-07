@@ -1,0 +1,114 @@
+{
+  "site": {
+    "name": "CashKaro",
+    "tagline": "India's Largest Cashback & Coupons Site",
+    "description": "Get the best cashback offers, coupons, and deals on your favorite brands. Shop via CashKaro and earn extra cashback on every purchase.",
+    "logo": "CK"
+  },
+  "seo": {
+    "home": {
+      "title": "CashKaro - India's Largest Cashback & Coupons Site",
+      "description": "Get up to 50% cashback on 1500+ sites including Amazon, Flipkart, Myntra. Plus exclusive coupons and deals on fashion, electronics, travel & more.",
+      "keywords": ["cashback", "coupons", "deals", "amazon cashback", "flipkart cashback", "online shopping"]
+    },
+    "stores": {
+      "title": "All Stores - Best Cashback Offers | CashKaro",
+      "description": "Browse 1500+ partner stores and get the highest cashback on all your online purchases. Shop smarter with CashKaro.",
+      "keywords": ["stores", "cashback stores", "online stores", "partner stores"]
+    },
+    "deals": {
+      "title": "Best Deals & Offers Today | CashKaro",
+      "description": "Discover the hottest deals, flash sales, and exclusive offers. Save big with cashback on every purchase.",
+      "keywords": ["deals", "offers", "flash deals", "discounts", "sale"]
+    },
+    "blogs": {
+      "title": "CashKaro Blog - Shopping Tips & Tricks",
+      "description": "Expert shopping tips, deal alerts, and guides to maximize your savings with CashKaro.",
+      "keywords": ["shopping blog", "deal tips", "savings guide", "cashback tips"]
+    }
+  },
+  "navigation": [
+    { "label": "Home", "href": "/" },
+    { "label": "Stores", "href": "/stores" },
+    { "label": "Deals", "href": "/deals" },
+    { "label": "Blog", "href": "/blogs" }
+  ],
+  "categories": [
+    { "id": "most-popular", "name": "Most Popular", "image": "https://asset20.ckassets.com/resources/image/category/biggest-sales-5257-17639845581.gif", "slug": "most-popular" },
+    { "id": "credit-cards", "name": "Credit Cards", "image": "https://asset20.ckassets.com/resources/image/category/banking-finance-offers-4684-17593288271.gif", "slug": "credit-cards" },
+    { "id": "fashion", "name": "Fashion", "image": "https://asset20.ckassets.com/resources/image/category/fashion-offers-4199-17352129510.png", "slug": "fashion" },
+    { "id": "beauty", "name": "Beauty & Grooming", "image": "https://asset20.ckassets.com/resources/image/category/beauty-personal-care-offers-4206-17352128850.png", "slug": "beauty" },
+    { "id": "electronics", "name": "Electronics", "image": "https://asset20.ckassets.com/resources/image/category/electronics-offers-4205-17584717970.png", "slug": "electronics" },
+    { "id": "mobiles", "name": "Mobiles", "image": "https://asset20.ckassets.com/resources/image/category/mobiles-phones-offers-4200-17352851830.png", "slug": "mobiles" },
+    { "id": "home-kitchen", "name": "Home & Kitchen", "image": "https://asset20.ckassets.com/resources/image/category/home-kitchen-offers-4209-17352129920.png", "slug": "home-kitchen" },
+    { "id": "min-cashback", "name": "Min 50% Cashback", "image": "https://asset20.ckassets.com/resources/image/category/min-cashback-5417-17585353791.png", "slug": "min-cashback" },
+    { "id": "travel", "name": "Flights & Hotels", "image": "https://asset20.ckassets.com/resources/image/category/travel-offers-4207-17352130220.png", "slug": "travel" },
+    { "id": "pharmacy", "name": "Pharmacy", "image": "https://asset20.ckassets.com/resources/image/category/health-medicine-offers-4203-17352130130.png", "slug": "pharmacy" },
+    { "id": "food-grocery", "name": "Food & Grocery", "image": "https://asset20.ckassets.com/resources/image/category/food-and-grocery-4901-17352860840.png", "slug": "food-grocery" },
+    { "id": "health", "name": "Health & Wellness", "image": "https://asset20.ckassets.com/resources/image/category/health-and-wellness-4900-17352129720.png", "slug": "health" }
+  ],
+  "heroBanners": [
+    {
+      "id": 1,
+      "title": "AJIO Red Hot Sale",
+      "subtitle": "50-90% Off + Flat 10% AJIO Supercash",
+      "cashback": "Up to 8% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/staticpage_images/1767593259360_ajiodesktopbanner-1767597910.png",
+      "bgColor": "#1a1a2e",
+      "store": "AJIO"
+    },
+    {
+      "id": 2,
+      "title": "JioMart Savings",
+      "subtitle": "Up to 20% Off On Fashion",
+      "cashback": "Up to 10% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/staticpage_images/Desktop%20Banner-1766466986.png",
+      "bgColor": "#1e3a5f",
+      "store": "JioMart"
+    },
+    {
+      "id": 3,
+      "title": "mCaffeine Glow",
+      "subtitle": "Buy 2 Products Get 3 Free",
+      "cashback": "Flat 15% Cashback",
+      "image": "https://asset22.ckassets.com/resources/image/staticpage_images/Desktop%20Banner-1767345561.png",
+      "bgColor": "#2d5a27",
+      "store": "mCaffeine"
+    }
+  ],
+  "stats": {
+    "totalCashbackPaid": "₹2,100+ Crores",
+    "activeUsers": "2 Crore+",
+    "partnerStores": "1500+",
+    "averageRating": "4.5"
+  },
+  "footer": {
+    "about": "CashKaro.com is India's Largest Cashback & Coupons site. Shop via CashKaro at 1500+ sites like Amazon, Flipkart, Myntra & more to earn extra cashback.",
+    "links": {
+      "company": [
+        { "label": "About Us", "href": "/about" },
+        { "label": "Careers", "href": "/careers" },
+        { "label": "Contact Us", "href": "/contact" },
+        { "label": "Press", "href": "/press" }
+      ],
+      "help": [
+        { "label": "How it Works", "href": "/how-it-works" },
+        { "label": "FAQs", "href": "/faqs" },
+        { "label": "Missing Cashback", "href": "/missing-cashback" },
+        { "label": "Terms & Conditions", "href": "/terms" }
+      ],
+      "categories": [
+        { "label": "Fashion", "href": "/stores?category=fashion" },
+        { "label": "Electronics", "href": "/stores?category=electronics" },
+        { "label": "Travel", "href": "/stores?category=travel" },
+        { "label": "Beauty", "href": "/stores?category=beauty" }
+      ]
+    },
+    "social": {
+      "facebook": "https://facebook.com/cashkaro",
+      "twitter": "https://twitter.com/cashkaro",
+      "instagram": "https://instagram.com/cashkaro",
+      "youtube": "https://youtube.com/cashkaro"
+    }
+  }
+}
