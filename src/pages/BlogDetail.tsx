@@ -112,7 +112,7 @@ const BlogDetail = () => {
               <p className="text-foreground leading-relaxed">{blog.content}</p>
               <p className="text-foreground leading-relaxed mt-4">
                 Shopping smart means not just finding the best prices, but also
-                maximizing your savings through cashback offers. With CashKaro,
+                maximizing your savings through cashback offers. With Dealsgram,
                 every purchase becomes an opportunity to earn money back.
               </p>
               <p className="text-foreground leading-relaxed mt-4">

@@ -1,5 +1,5 @@
-# CashKaro Robots.txt
-# https://cashkaro.com
+# Dealsgram Robots.txt
+# https://Dealsgram.com
 
 User-agent: Googlebot
 Allow: /
@@ -20,7 +20,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://cashkaro.com/sitemap.xml
+Sitemap: https://Dealsgram.com/sitemap.xml
 
 # Crawl-delay (optional)
 Crawl-delay: 1

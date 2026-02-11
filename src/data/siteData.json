@@ -1,29 +1,29 @@
 {
   "site": {
-    "name": "CashKaro",
+    "name": "Dealsgram",
     "tagline": "India's Largest Cashback & Coupons Site",
-    "description": "Get the best cashback offers, coupons, and deals on your favorite brands. Shop via CashKaro and earn extra cashback on every purchase.",
+    "description": "Get the best cashback offers, coupons, and deals on your favorite brands. Shop via Dealsgram and earn extra cashback on every purchase.",
     "logo": "CK"
   },
   "seo": {
     "home": {
-      "title": "CashKaro - India's Largest Cashback & Coupons Site",
+      "title": "Dealsgram - India's Largest Cashback & Coupons Site",
       "description": "Get up to 50% cashback on 1500+ sites including Amazon, Flipkart, Myntra. Plus exclusive coupons and deals on fashion, electronics, travel & more.",
       "keywords": ["cashback", "coupons", "deals", "amazon cashback", "flipkart cashback", "online shopping"]
     },
     "stores": {
-      "title": "All Stores - Best Cashback Offers | CashKaro",
-      "description": "Browse 1500+ partner stores and get the highest cashback on all your online purchases. Shop smarter with CashKaro.",
+      "title": "All Stores - Best Cashback Offers | Dealsgram",
+      "description": "Browse 1500+ partner stores and get the highest cashback on all your online purchases. Shop smarter with Dealsgram.",
       "keywords": ["stores", "cashback stores", "online stores", "partner stores"]
     },
     "deals": {
-      "title": "Best Deals & Offers Today | CashKaro",
+      "title": "Best Deals & Offers Today | Dealsgram",
       "description": "Discover the hottest deals, flash sales, and exclusive offers. Save big with cashback on every purchase.",
       "keywords": ["deals", "offers", "flash deals", "discounts", "sale"]
     },
     "blogs": {
-      "title": "CashKaro Blog - Shopping Tips & Tricks",
-      "description": "Expert shopping tips, deal alerts, and guides to maximize your savings with CashKaro.",
+      "title": "Dealsgram Blog - Shopping Tips & Tricks",
+      "description": "Expert shopping tips, deal alerts, and guides to maximize your savings with Dealsgram.",
       "keywords": ["shopping blog", "deal tips", "savings guide", "cashback tips"]
     }
   },
@@ -83,7 +83,7 @@
     "averageRating": "4.5"
   },
   "footer": {
-    "about": "CashKaro.com is India's Largest Cashback & Coupons site. Shop via CashKaro at 1500+ sites like Amazon, Flipkart, Myntra & more to earn extra cashback.",
+    "about": "Dealsgram.com is India's Largest Cashback & Coupons site. Shop via Dealsgram at 1500+ sites like Amazon, Flipkart, Myntra & more to earn extra cashback.",
     "links": {
       "company": [
         { "label": "About Us", "href": "/about" },
@@ -105,10 +105,10 @@
       ]
     },
     "social": {
-      "facebook": "https://facebook.com/cashkaro",
-      "twitter": "https://twitter.com/cashkaro",
-      "instagram": "https://instagram.com/cashkaro",
-      "youtube": "https://youtube.com/cashkaro"
+      "facebook": "https://facebook.com/Dealsgram",
+      "twitter": "https://twitter.com/Dealsgram",
+      "instagram": "https://instagram.com/Dealsgram",
+      "youtube": "https://youtube.com/Dealsgram"
     }
   }
 }

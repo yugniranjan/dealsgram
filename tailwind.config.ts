@@ -51,12 +51,12 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        cashkaro: {
-          orange: "hsl(var(--cashkaro-orange))",
-          purple: "hsl(var(--cashkaro-purple))",
-          blue: "hsl(var(--cashkaro-blue))",
-          green: "hsl(var(--cashkaro-green))",
-          yellow: "hsl(var(--cashkaro-yellow))",
+        Dealsgram: {
+          orange: "hsl(var(--Dealsgram-orange))",
+          purple: "hsl(var(--Dealsgram-purple))",
+          blue: "hsl(var(--Dealsgram-blue))",
+          green: "hsl(var(--Dealsgram-green))",
+          yellow: "hsl(var(--Dealsgram-yellow))",
         },
       },
       borderRadius: {

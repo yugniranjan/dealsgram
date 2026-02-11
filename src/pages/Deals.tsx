@@ -117,7 +117,7 @@ const Deals = () => {
                       {deal.store}
                     </span>
                     {deal.featured && (
-                      <Badge className="bg-cashkaro-green text-white">
+                      <Badge className="bg-Dealsgram-green text-white">
                         Featured
                       </Badge>
                     )}

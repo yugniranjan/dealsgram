@@ -36,13 +36,13 @@
 
     --radius: 0.75rem;
 
-    /* Custom CashKaro colors */
-    --cashkaro-orange: 24 100% 50%;
-    --cashkaro-purple: 280 60% 25%;
-    --cashkaro-blue: 217 91% 60%;
-    --cashkaro-green: 142 70% 45%;
-    --cashkaro-yellow: 45 100% 51%;
-    --cashkaro-gradient: linear-gradient(135deg, hsl(280 60% 25%) 0%, hsl(300 70% 35%) 100%);
+    /* Custom Dealsgram colors */
+    --Dealsgram-orange: 24 100% 50%;
+    --Dealsgram-purple: 280 60% 25%;
+    --Dealsgram-blue: 217 91% 60%;
+    --Dealsgram-green: 142 70% 45%;
+    --Dealsgram-yellow: 45 100% 51%;
+    --Dealsgram-gradient: linear-gradient(135deg, hsl(280 60% 25%) 0%, hsl(300 70% 35%) 100%);
     --flash-deals-bg: linear-gradient(180deg, hsl(280 60% 25%) 0%, hsl(280 50% 35%) 100%);
   }
 
@@ -112,7 +112,7 @@
   }
 
   .gradient-text {
-    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--cashkaro-yellow)) 100%);
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--Dealsgram-yellow)) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;

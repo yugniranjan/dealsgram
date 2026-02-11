@@ -91,7 +91,7 @@ const Footer = () => {
             </a>
           </div>
           <p className="text-sm text-background/60">
-            © {new Date().getFullYear()} CashKaro. All rights reserved.
+            © {new Date().getFullYear()} Dealsgram. All rights reserved.
           </p>
         </div>
       </div>

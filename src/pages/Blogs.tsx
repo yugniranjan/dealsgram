@@ -18,7 +18,7 @@ const Blogs = () => {
   return (
     <Layout>
       <SEO 
-        title="CashKaro Blog - Shopping Tips & Tricks"
+        title="Dealsgram Blog - Shopping Tips & Tricks"
         description={siteData.seo.blogs.description}
         keywords={siteData.seo.blogs.keywords}
         url="/blogs"
@@ -29,7 +29,7 @@ const Blogs = () => {
           {/* Header */}
           <div className="text-center mb-10">
             <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-2">
-              CashKaro Blog
+              Dealsgram Blog
             </h1>
             <p className="text-muted-foreground max-w-2xl mx-auto">
               Expert shopping tips, deal alerts, and guides to maximize your savings
